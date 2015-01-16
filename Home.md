@@ -1,4 +1,10 @@
-Welcome to the bitcoin-exchange wiki!
+#### About
+
+[Insert Text]
+
+#### Description
+
+[Insert Text]
 
 #### Project Members
 - Garrett Thornburg
