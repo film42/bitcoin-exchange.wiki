@@ -1,6 +1,6 @@
 #### About
 
-bitcoin-exchange is precisely what the name implies. This project is intended to be web application that provides matching between those buying and selling Bitcoin. This repository is the web interface that users will use to create orders. Matching will occur in a [separate service](https://github.com/film42/dark-pool).
+With bitcoin becoming more trustworthy and more widely used, bitcoin-exchange provides a simple and straightforward way to do precisely what the name implies. This project is intended to be web application that provides matching between those buying and selling Bitcoin. This repository is the web interface that users will use to create orders. Matching will occur in a [separate service](https://github.com/film42/dark-pool).
 
 #### Description
 
