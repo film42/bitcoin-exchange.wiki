@@ -4,9 +4,9 @@
 -----------
 
 ### Orders?
-* blah
-* blah
-* blah
+* Market Orders
+* Limit Orders
+* Stop Orders
 
 ### API?
 * blah
