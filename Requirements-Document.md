@@ -1,6 +1,6 @@
 Product Requirements
 
-[darkpool](https://github.com/film42/darkpool)
+[dark-pool](https://github.com/film42/dark-pool)
 * blah
 * blah
 * blah
