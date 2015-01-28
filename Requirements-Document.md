@@ -16,17 +16,21 @@
 [bitcoin-exchange](https://github.com/film42/bitcoin-exchange)
 ------------------
 
-### Registration?
-* blah
-* blah
-* blah
+### Authentication
+* Users can register from the front page with a unique e-mail address and a password of at least 8 characters.
+* Users can login from the front page.
+* Only authenticated users can make orders.
+* Only authenticated users can view market visualizations. (?)
 
-### Orders?
-* blah
-* blah
-* blah
+### Orders
+* Buy
+* Sell
+* ???
+* Profit!
 
-### Visualization?
-* blah
-* blah
-* blah
+### Market Visualizations
+* Users can view a price chart.
+* Users can view a depth chart.
+* Users can view the order book.
+* The order book includes the bid-ask spread.
+* All visualizations are real-time.
