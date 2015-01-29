@@ -34,3 +34,9 @@
 * Users can view the order book.
 * The order book includes the bid-ask spread.
 * All visualizations are real-time.
+
+### Money Management
+* Users have an available account balance for each security
+* Users can withdraw
+* Users can deposit
+* Users can purchase faux bitcoins
