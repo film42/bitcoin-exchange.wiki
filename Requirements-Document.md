@@ -40,3 +40,4 @@
 * Users can withdraw
 * Users can deposit
 * Users can purchase faux bitcoins
+* Karma score
