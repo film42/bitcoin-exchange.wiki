@@ -23,7 +23,7 @@
 ### Orders
 * Users can easily place a market order to buy or sell
 * Minimal advanced features are provided for users who are more comfortable with exchanges
-* The application limits orders when users do not have sufficient funds
+* The application prevents orders when users do not have sufficient funds
 
 ### Market Visualizations
 * Users can view a price chart
