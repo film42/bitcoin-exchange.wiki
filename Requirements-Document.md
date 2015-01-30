@@ -1,5 +1,3 @@
-(Feel free to change the content and organization of this document as you see fit.)
-
 [dark-pool](https://github.com/film42/dark-pool)
 -----------
 
@@ -17,23 +15,22 @@
 ------------------
 
 ### Authentication
-* Users can register from the front page with a unique e-mail address and a password of at least 8 characters.
-* Users can login from the front page.
-* Only authenticated users can make orders.
-* Only authenticated users can view market visualizations. (?)
+* Users can register from the front page with a unique e-mail address and a password of at least 8 characters
+* Users can login from the front page
+* Only authenticated users can make orders
+* Only authenticated users can view personal trend visualizations
 
 ### Orders
-* Buy
-* Sell
-* ???
-* Profit!
+* Users can easily place a market order to buy or sell
+* Minimal advanced features are provided for users who are more comfortable with exchanges
+* The application limits orders when users do not have sufficient funds
 
 ### Market Visualizations
-* Users can view a price chart.
-* Users can view a depth chart.
-* Users can view the order book.
-* The order book includes the bid-ask spread.
-* All visualizations are real-time.
+* Users can view a price chart
+* Users can view a depth chart
+* Users can view the order book
+* The order book includes the bid-ask spread
+* All visualizations are real-time
 
 ### Money Management
 * Users have an available account balance for each security
