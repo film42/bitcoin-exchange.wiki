@@ -38,3 +38,7 @@
 * Users can deposit
 * Users can purchase faux bitcoins
 * Karma score
+
+### Gamification
+* Users are given a small amount of bitcoin to begin trading
+* Leader-boards are kept and users can obtain achievements / awards based on their success
