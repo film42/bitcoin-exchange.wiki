@@ -1,15 +1,25 @@
 [dark-pool](https://github.com/film42/dark-pool)
 -----------
 
-### Orders?
-* Market Orders
-* Limit Orders
-* Stop Orders
+### Orders
+* Market Orders: As a matching engine, I can match a standard market order against any other type of order.
+* Limit Orders: As a matching engine, I can match a standard limit order against any other type of order.
+* Stop Orders: As a matching engine, I can follow a reference price and use that to turn a standard stop order into a market order, and fulfill it.
+* Canceling Orders: As a matching engine, I can cancel any unfulfilled, or partially fulfilled, orders.
 
-### API?
-* blah
-* blah
-* blah
+### Trading
+* As a matching engine, I prevent all trades that would execute against the same account by following the "Version 1, Decrement" plan [as outlined by NASDAQ](https://www.nasdaqtrader.com/content/productsservices/trading/selfmatchprevention.pdf). 
+
+### Events
+* As a matching engine, I reliably publish all events and keep a ledger that can be re-parsed at any time should their be some type of network failure.
+
+### API
+* Can publish realtime updates using its event stream
+* Provides analytic data, such as market graphs, market spread, etc. over time.
+* Interface for adding, canceling, and checking status of all orders, for all accounts.
+
+### Data Warehouse
+* Is responsible for storing any and all data that passes through the matching engine. Including, but not limited to: Orders, Canceled Orders, Trades, Trade Errors (self-matching), Matching Engine Errors, and any other Service Errors.
 
 [bitcoin-exchange](https://github.com/film42/bitcoin-exchange)
 ------------------
