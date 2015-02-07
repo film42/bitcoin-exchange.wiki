@@ -4,4 +4,4 @@
 
 3. [Requirements Document](https://github.com/film42/bitcoin-exchange/wiki/Requirements-Document)
 
-4. Pert & Gantt Charts
+4. [Pert](https://drive.google.com/file/d/0B61tSETKk1a6MDBxTUQ5YmtpWTA/view?usp=sharing) and [Gantt](https://drive.google.com/file/d/0B61tSETKk1a6ajNiYlpmbTN2NlE/view?usp=sharing) Charts
