@@ -3,3 +3,5 @@
 2. [Organization Chart](https://drive.google.com/file/d/0B61tSETKk1a6OEpjaElrYTBhTXc/view?usp=sharing)
 
 3. [Requirements Document](https://github.com/film42/bitcoin-exchange/wiki/Requirements-Document)
+
+4. Pert & Gantt Charts
