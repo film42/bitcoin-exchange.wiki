@@ -1,1 +1,1 @@
-placeholder
+[darkpool diagram](https://slack-redir.com/link?url=https%3A%2F%2Fwww.lucidchart.com%2FpublicSegments%2Fview%2F54dfedb1-e0e4-401e-93fa-5f190a00dcf7&v=3)
