@@ -2,6 +2,8 @@
 
 ## Place Order
 Request
+
+
     {
         "amount": "<number>",
         "price": "<number>",
@@ -11,6 +13,8 @@ Request
     }
 
 Response
+
+
     {
         "id": "<UUID>"
     }
