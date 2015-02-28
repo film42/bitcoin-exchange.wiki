@@ -38,5 +38,5 @@ Response
         "status": "<status>", // What are the legal values of "status"?
         "settled": "<boolean>",
         "create_at": "<time>",
-        "traded_at": "<time>
+        "fulfilled_at": "<time>
     }
