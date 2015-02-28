@@ -29,8 +29,8 @@ Get order by id.
 Response
 
     {
-        "originalQuantity": "<number>",
-        "currentQuantity": "<number>",
+        "quantity": "<number>",
+        "current_quantity": "<number>",
         "price": "<number>",
         "side": "[buy|sell]",
         "type": "[market|limit|stop]",
