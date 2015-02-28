@@ -37,6 +37,6 @@ Response
         "threashold": "<number>?",
         "status": "<status>", // What are the legal values of "status"?
         "settled": "<boolean>",
-        "create_time": "<time>", // Do we want this?
-        "finish_time": "<time> // Do we want this?
+        "create_at": "<time>",
+        "traded_at": "<time>
     }
