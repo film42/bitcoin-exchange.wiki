@@ -35,6 +35,8 @@ Response
         "side": "[buy|sell]",
         "type": "[market|limit|stop]",
         "threashold": "<number>?",
-        "status": "<status>",
-        "settled": "<boolean>"
+        "status": "<status>", // What are the legal values of "status"?
+        "settled": "<boolean>",
+        "create_time": "<time>", // Do we want this?
+        "finish_time": "<time> // Do we want this?
     }
