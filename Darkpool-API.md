@@ -24,10 +24,10 @@ Response
 
 
 ## Cancel Order
-DELETE/orders/<order-id>
+DELETE/orders/\<order-id\>
 
 ## Get Order
-GET /orders/<order-id>
+GET /orders/\<order-id\>
 
 Response
 
