@@ -1,6 +1,9 @@
 # Orders
 
 ## Place Order
+
+POST /orders
+
 Request
 
 
@@ -21,10 +24,10 @@ Response
 
 
 ## Cancel Order
-Order is canceled by id.
+DELETE/orders/<order-id>
 
 ## Get Order
-Get order by id.
+GET /orders/<order-id>
 
 Response
 
