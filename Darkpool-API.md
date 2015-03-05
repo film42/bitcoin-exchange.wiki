@@ -24,7 +24,11 @@ Response
 
 
 ## Cancel Order
-DELETE/orders/\<order-id\>
+DELETE /orders/\<order-id\>
+
+It should return a 200 or 202 if the order is canceled.
+
+I do not know what to return if the order cannot be canceled yet.
 
 ## Get Order
 GET /orders/\<order-id\>
