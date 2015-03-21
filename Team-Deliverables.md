@@ -7,3 +7,5 @@
 4. [Pert](https://drive.google.com/file/d/0B61tSETKk1a6MDBxTUQ5YmtpWTA/view?usp=sharing) and [Gantt](https://drive.google.com/file/d/0B61tSETKk1a6ajNiYlpmbTN2NlE/view?usp=sharing) Charts
 
 5. [Design Document](https://drive.google.com/file/d/0B61tSETKk1a6dm55dGxyYzgyTTg/view?usp=sharing)
+
+6. [Test Plan and Specification](https://drive.google.com/file/d/0B61tSETKk1a6c1hKT0dibjhOVUk/view?usp=sharing)
